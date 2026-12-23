@@ -1,0 +1,16 @@
+Provider logos
+
+brevo, google (contains the Gmail icon), hetzner, infomaniak, ionos, mailgun,
+resend, sparkpost, zoho:
+Simple Icons 16.39.0 (https://simpleicons.org), icon files released under
+CC0 1.0. A brand colour was added to each file.
+
+elastic.svg: unchanged file from the Elastic Email brand assets page
+(https://elasticemail.com/brand-assets).
+
+mailersend.svg: unchanged file from the MailerSend brand assets page
+(https://www.mailersend.com/brand-assets).
+
+All names and logos are trademarks of their respective owners and are not
+covered by the licence of this plugin. They are shown only to identify the
+service a connection uses. No affiliation or endorsement is implied.
